@@ -858,7 +858,6 @@ img {
     order: -1;
     width: 100%;
   }
-
 }
 
 @media (max-width: 480px) {
@@ -877,5 +876,4 @@ img {
   .footer-grid {
     grid-template-columns: 1fr;
   }
-
 }
