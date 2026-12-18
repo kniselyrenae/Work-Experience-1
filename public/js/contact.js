@@ -1,4 +1,6 @@
 const form = document.getElementById('contact-form');
+const loadedAtEl = document.getElementById('form-loaded-at');
+loadedAtEl.value = Date.now();
 const statusEl = document.getElementById('form-status');
 
 form.addEventListener('submit', async (event) => {
